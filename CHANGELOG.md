@@ -5,6 +5,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-04
+
 ### Added
 
 - `agent-pin scan`: inventory of the MCP servers, agent skills and instruction files in a project, and with `--user`
@@ -17,4 +19,5 @@ All notable changes to this project are documented here. The format follows
   removed components and exit 1 when anything differs.
 - A GitHub Action that runs `agent-pin check`.
 
-[Unreleased]: https://github.com/OsamaWehbi/agent-pin/commits/main
+[Unreleased]: https://github.com/OsamaWehbi/agent-pin/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/OsamaWehbi/agent-pin/releases/tag/v0.1.0
