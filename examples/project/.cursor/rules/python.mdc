@@ -1,0 +1,5 @@
+---
+description: Python style
+globs: "**/*.py"
+---
+Use type hints and f-strings. Prefer pathlib over os.path.

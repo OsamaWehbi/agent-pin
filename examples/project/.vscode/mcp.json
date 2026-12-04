@@ -1,0 +1,14 @@
+{
+  // VS Code reads this file with comments and trailing commas allowed.
+  "servers": {
+    "time": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["mcp-server-time==2026.1.26"],
+    },
+    "metrics": {
+      "type": "http",
+      "url": "http://metrics.example.com/mcp", /* plain http */
+    },
+  },
+}
